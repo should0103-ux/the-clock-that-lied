@@ -1,0 +1,34 @@
+name: render
+on:
+  workflow_dispatch:
+    inputs:
+      chunks:
+        description: "number of parallel chunks"
+        default: "8"
+jobs:
+  frames:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        chunk: [0,1,2,3,4,5,6,7]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Blender
+        run: |
+          curl -sL -o b.tar.xz https://download.blender.org/release/Blender5.2/blender-5.2.5-linux-x64.tar.xz
+          tar -xf b.tar.xz
+          echo "$PWD/blender-5.2.5-linux-x64" >> $GITHUB_PATH
+      - name: Render chunk
+        run: |
+          TOTAL=1179; N=8; C=${{ matrix.chunk }}
+          PER=$(( (TOTAL + N - 1) / N ))
+          F0=$(( C * PER + 1 )); F1=$(( (C+1) * PER )); [ $F1 -gt $TOTAL ] && F1=$TOTAL
+          echo "chunk $C frames $F0-$F1"
+          mkdir -p out
+          blender -b anim.blend -P scripts/render_all.py -- out $F0 $F1
+          ffmpeg -y -framerate 24 -start_number $F0 -i out/f%05d.png -c:v libx264 -pix_fmt yuv420p -crf 16 seg_$C.mp4
+      - uses: actions/upload-artifact@v4
+        with:
+          name: seg-${{ matrix.chunk }}
+          path: seg_*.mp4
