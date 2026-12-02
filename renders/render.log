@@ -1,9 +1,1 @@
-00:00.676  blend            | Read blend: "/app/conversations/6b0d003b05836180b0bedefb/case/anim.blend"
-00:36.528  render           | Saved: '/app/conversations/6b0d003b05836180b0bedefb/case/renders/final/f00001.png'
-[INFO ] services.locationservice ...............: Not adding link to MakeHuman user data, since neither explicit path nor auto-discovery is set in preferences.
-[INFO ] mpfb.init ..............................: Build info 20261010
-[INFO ] mpfb.init ..............................: Online access preference is not enabled. Not checking if MakeHuman is online.
-[INFO ] mpfb.init ..............................: MPFB initialization has finished.
-FRAME 1
-01:10.478  render           | Saved: '/app/conversations/6b0d003b05836180b0bedefb/case/renders/final/f00002.png'
-FRAME 2
+00:01.103  blend            | Read blend: "/app/conversations/6b0d003b05836180b0bedefb/case/anim.blend"
