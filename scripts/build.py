@@ -280,6 +280,9 @@ for s in SHOTS:
 sc.render.fps = 24
 sc.cycles.max_bounces = 4
 sc.cycles.transparent_max_bounces = 4
+# GRADE_EXPOSURE: lift towards the reference brightness
+sc.view_settings.exposure = 0.7
+sc.view_settings.look = 'AgX - Punchy'
 sc.frame_start = 1
 sc.frame_end = SHOTS[-1]["f1"]
 sc.frame_set(1)

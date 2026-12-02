@@ -369,7 +369,8 @@ def setup_render(res=(1080, 1920), samples=96, engine="CYCLES", motion_blur=True
     vs = s.view_settings
     try:
         vs.view_transform = "AgX"
-        vs.look = "AgX - Medium High Contrast"
+        vs.look = "AgX - Punchy"
+        vs.exposure = 0.45
     except Exception:
         pass
     vs.exposure = 0.0
