@@ -1,0 +1,60 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 720
+PlayResY: 1280
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,DejaVu Sans,46,&H00F2EFE8,&H00F2EFE8,&H00141010,&H90000000,0,0,0,0,100,100,0.6,0,1,3.0,2.2,2,64,64,96,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.70,Cap,,0,0,0,,The call came
+Dialogue: 0,0:00:00.67,0:00:01.71,Cap,,0,0,0,,at 3:07 in
+Dialogue: 0,0:00:01.68,0:00:02.31,Cap,,0,0,0,,the morning.
+Dialogue: 0,0:00:02.69,0:00:03.77,Cap,,0,0,0,,A woman's voice.
+Dialogue: 0,0:00:03.96,0:00:04.68,Cap,,0,0,0,,He's dead.
+Dialogue: 0,0:00:04.95,0:00:05.56,Cap,,0,0,0,,Come now.
+Dialogue: 0,0:00:06.62,0:00:07.46,Cap,,0,0,0,,The detective found
+Dialogue: 0,0:00:07.43,0:00:07.75,Cap,,0,0,0,,him in the
+Dialogue: 0,0:00:07.73,0:00:09.27,Cap,,0,0,0,,study. Face down.
+Dialogue: 0,0:00:09.32,0:00:10.00,Cap,,0,0,0,,No wounds.
+Dialogue: 0,0:00:10.01,0:00:10.85,Cap,,0,0,0,,No struggle.
+Dialogue: 0,0:00:11.39,0:00:11.96,Cap,,0,0,0,,Above him,
+Dialogue: 0,0:00:11.92,0:00:12.47,Cap,,0,0,0,,the clock had
+Dialogue: 0,0:00:12.45,0:00:13.33,Cap,,0,0,0,,stopped at exactly
+Dialogue: 0,0:00:13.36,0:00:14.93,Cap,,0,0,0,,3:07. The time
+Dialogue: 0,0:00:14.91,0:00:15.59,Cap,,0,0,0,,of the call.
+Dialogue: 0,0:00:15.86,0:00:17.11,Cap,,0,0,0,,Perfect. That was
+Dialogue: 0,0:00:17.09,0:00:18.08,Cap,,0,0,0,,the first mistake.
+Dialogue: 0,0:00:18.34,0:00:18.93,Cap,,0,0,0,,The clock was
+Dialogue: 0,0:00:18.92,0:00:20.19,Cap,,0,0,0,,electric. It never
+Dialogue: 0,0:00:20.19,0:00:21.70,Cap,,0,0,0,,stops. Someone had
+Dialogue: 0,0:00:21.69,0:00:22.54,Cap,,0,0,0,,pulled the plug.
+Dialogue: 0,0:00:22.75,0:00:23.41,Cap,,0,0,0,,The wife said
+Dialogue: 0,0:00:23.39,0:00:24.13,Cap,,0,0,0,,she slept through
+Dialogue: 0,0:00:24.12,0:00:25.45,Cap,,0,0,0,,everything. Her shoes
+Dialogue: 0,0:00:25.43,0:00:26.31,Cap,,0,0,0,,said otherwise.
+Dialogue: 0,0:00:26.53,0:00:27.29,Cap,,0,0,0,,Her soles were
+Dialogue: 0,0:00:27.26,0:00:28.09,Cap,,0,0,0,,bone dry.
+Dialogue: 0,0:00:28.47,0:00:28.89,Cap,,0,0,0,,But it had
+Dialogue: 0,0:00:28.86,0:00:29.64,Cap,,0,0,0,,been raining since
+Dialogue: 0,0:00:29.62,0:00:30.81,Cap,,0,0,0,,two. She never
+Dialogue: 0,0:00:30.80,0:00:31.59,Cap,,0,0,0,,ran for help.
+Dialogue: 0,0:00:31.81,0:00:32.32,Cap,,0,0,0,,She called me
+Dialogue: 0,0:00:32.31,0:00:34.03,Cap,,0,0,0,,first. The detective
+Dialogue: 0,0:00:34.02,0:00:34.66,Cap,,0,0,0,,opened the dead
+Dialogue: 0,0:00:34.64,0:00:35.51,Cap,,0,0,0,,man's phone.
+Dialogue: 0,0:00:35.89,0:00:36.72,Cap,,0,0,0,,One message,
+Dialogue: 0,0:00:36.84,0:00:39.06,Cap,,0,0,0,,unsent. She knows.
+Dialogue: 0,0:00:39.38,0:00:40.06,Cap,,0,0,0,,The clock didn't
+Dialogue: 0,0:00:40.02,0:00:41.34,Cap,,0,0,0,,stop at 3:07.
+Dialogue: 0,0:00:41.67,0:00:42.52,Cap,,0,0,0,,She stopped it.
+Dialogue: 0,0:00:42.90,0:00:43.42,Cap,,0,0,0,,To build the
+Dialogue: 0,0:00:43.42,0:00:45.07,Cap,,0,0,0,,alibi. Because the
+Dialogue: 0,0:00:45.05,0:00:45.93,Cap,,0,0,0,,truth was simple.
+Dialogue: 0,0:00:46.31,0:00:46.96,Cap,,0,0,0,,She was already
+Dialogue: 0,0:00:46.93,0:00:47.67,Cap,,0,0,0,,in the house.
+Dialogue: 0,0:00:47.86,0:00:48.45,Cap,,0,0,0,,And she never
+Dialogue: 0,0:00:48.45,0:00:49.15,Cap,,0,0,0,,left.

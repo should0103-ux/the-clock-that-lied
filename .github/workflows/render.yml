@@ -27,8 +27,9 @@ jobs:
           echo "chunk $C frames $F0-$F1"
           mkdir -p out
           blender -b anim.blend -P scripts/render_all.py -- out $F0 $F1
-          ffmpeg -y -framerate 24 -start_number $F0 -i out/f%05d.png -c:v libx264 -pix_fmt yuv420p -crf 16 seg_$C.mp4
       - uses: actions/upload-artifact@v4
         with:
-          name: seg-${{ matrix.chunk }}
-          path: seg_*.mp4
+          name: frames-${{ matrix.chunk }}
+          path: out/*.png
+          compression-level: 0
+          retention-days: 7
